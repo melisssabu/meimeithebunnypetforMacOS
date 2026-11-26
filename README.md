@@ -66,15 +66,4 @@ MeiMeiPet-macOS/
 │   └── build-app.sh
 ├── .gitignore
 ├── README.md
-└── THIRD_PARTY_ASSETS.md
 ```
-
-## Publishing and Licensing
-
-Source code and character artwork must be licensed separately. This repository does not claim ownership of the underlying Mei Mei / Laufey character identity or the reference artwork used to create the bundled sprite sheet.
-
-Non-commercial use does not automatically grant permission to redistribute copyrighted character artwork. Before making a repository public, obtain permission from the relevant rights holder or replace the bundled sprite sheet with an original character design that you are entitled to distribute.
-
-For a private repository or personal local use, keep access limited and do not represent the character or artwork as officially licensed or endorsed.
-
-See [THIRD_PARTY_ASSETS.md](THIRD_PARTY_ASSETS.md) for the asset notice.
