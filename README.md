@@ -1,7 +1,7 @@
 # meimeithebunnypetforMacOS
 # Mei Mei Pet for macOS
 
-Mei Mei Pet is a lightweight, standalone macOS desktop companion. It runs entirely from local sprite artwork and does not require ChatGPT, Codex, an API key, or an internet connection.
+Mei Mei Pet is a lightweight, standalone macOS desktop companion. It runs entirely from local sprite artwork.
 
 ## Features
 
